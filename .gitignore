@@ -1,0 +1,28 @@
+# Binary
+hwreport
+hwreport.exe
+hwreport-linux-amd64
+hwreport-darwin-amd64
+hwreport-windows.exe
+
+# Go
+*.exe
+go.sum
+
+# Reports
+*.json
+reports/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
