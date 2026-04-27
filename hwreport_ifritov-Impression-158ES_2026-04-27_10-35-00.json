@@ -1,0 +1,145 @@
+{
+  "collector": {
+    "timestamp": "2026-04-27 10:35:00",
+    "hostname": "ifritov-Impression-158ES",
+    "os": {
+      "hostname": "",
+      "os": "Linux",
+      "kernel": "7.0.0-14-generic",
+      "architecture": "amd64",
+      "version": ""
+    },
+    "cpu": {
+      "vendor": "GenuineIntel",
+      "model": "12th Gen Intel(R) Core(TM) i3-1215U",
+      "cores": 8,
+      "threads": 8,
+      "mhz": 1600.024,
+      "cache": 10485760,
+      "physical_cores": 8,
+      "logical_cores": 8
+    },
+    "memory": {
+      "total": 15943204864,
+      "available": 12368138240,
+      "used": 3575066624,
+      "total_gb": 14.8482666015625,
+      "available_gb": 11.518726348876953,
+      "used_gb": 3.329540252685547,
+      "page_size": 4096
+    },
+    "disks": [
+      {
+        "name": "nvme0n1",
+        "model": "WD Green SN3000 1TB",
+        "vendor": "",
+        "serial_number": "25364J802190",
+        "size": 10001905090560,
+        "size_gb": 9315,
+        "type": "SSD",
+        "stemdev": "",
+        "rotational": false,
+        "num_blocks": 0,
+        "block_size": 0
+      }
+    ],
+    "gpu": {
+      "graphics_cards": [
+        {
+          "vendor": "Intel Corporation",
+          "model": "Alder Lake-UP3 GT1 [UHD Graphics]",
+          "driver": "",
+          "vram": 0,
+          "vram_gb": 0
+        },
+        {
+          "vendor": "",
+          "model": "[8086:46b3] (rev 0c)",
+          "driver": "",
+          "vram": 0,
+          "vram_gb": 0
+        }
+      ]
+    },
+    "network": [
+      {
+        "name": "lo",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "00:00:00:00:00:00",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "enp2s0",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "34:1a:4d:7a:b8:97",
+        "mac_address": "34:1a:4d:7a:b8:97",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "enx341a4d7ab897",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "wlo1",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "fc:6d:77:94:ef:e4",
+        "mac_address": "fc:6d:77:94:ef:e4",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "wlp0s20f3",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "wlxfc6d7794efe4",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      },
+      {
+        "name": "wlxfc6d7794efe4",
+        "mac_address": "",
+        "speed": 0,
+        "ipv4": null,
+        "ipv6": null
+      }
+    ]
+  },
+  "rating": {
+    "total": 41,
+    "cpu": 21,
+    "ram": 23,
+    "disk": 100,
+    "gpu": 20,
+    "breakdown": ""
+  }
+}
